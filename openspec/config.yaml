@@ -1,0 +1,49 @@
+schema: spec-driven
+
+context: |
+  Project Name: Snapet
+
+  Snapet is a modern social media platform focused exclusively on pets.
+
+  Frontend Stack:
+  - Next.js 15
+  - TypeScript
+  - TailwindCSS
+  - Shadcn/UI
+
+  Backend Stack:
+  - FastAPI
+  - SQLAlchemy
+  - PostgreSQL
+  - JWT Authentication
+
+  Main Features:
+  - authentication
+  - user profiles
+  - pet profiles
+  - social feed
+  - posts
+  - comments
+  - likes
+  - follows
+
+  Development Rules:
+  - clean architecture
+  - reusable components
+  - strong typing
+  - responsive design
+  - modular backend
+  - SOLID principles
+
+rules:
+  proposal:
+    - Keep proposals concise
+    - Include goals and non-goals
+
+  tasks:
+    - Break tasks into small steps
+    - Separate frontend/backend tasks
+
+  design:
+    - Explain architecture decisions
+    - Describe API flow

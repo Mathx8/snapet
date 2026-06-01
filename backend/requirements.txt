@@ -1,0 +1,9 @@
+fastapi[standard]
+sqlalchemy
+psycopg2-binary
+alembic
+pydantic[email]
+python-jose[cryptography]
+passlib[argon2]
+python-multipart
+python-dotenv
